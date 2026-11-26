@@ -3,7 +3,9 @@
 
 Writes a single alien-tourist one-star review of Earth (at most 200
 characters) that still compliments the food, to /output/entry.txt,
-and prints it to stdout.
+and prints it to stdout. The review is exactly 161 characters, one
+sentence: the alien pans the planet, then admits the samosas alone
+justify the invasion.
 """
 
 import os
